@@ -1,12 +1,12 @@
 {
-    "version": "1.3.0-alpha.20261224001009",
+    "version": "1.3.0-alpha.20261225001009",
     "description": "Cangjie (仓颉) programming language SDK - nightly build (from cangjie kernel main branch)",
     "homepage": "https://gitcode.com/Cangjie/nightly_build",
     "license": "Apache-2.0",
     "architecture": {
         "64bit": {
-            "url": "https://gitcode.com/Cangjie/nightly_build/releases/download/1.3.0-alpha.20261224001009/cangjie-sdk-windows-x64-1.3.0-alpha.20261224001009.zip",
-            "hash": "b943b3450e2f69cdcfd4a7cda9c23ca6218fcbbd293ceb0ed701c4b07f0b0080",
+            "url": "https://gitcode.com/Cangjie/nightly_build/releases/download/1.3.0-alpha.20261225001009/cangjie-sdk-windows-x64-1.3.0-alpha.20261225001009.zip",
+            "hash": "649c710adbaeeacbfbf9c938c1554d18b5aa298253eea09c2eeb64d8c7c9224b",
             "extract_dir": "cangjie"
         }
     },
